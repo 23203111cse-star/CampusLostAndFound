@@ -1,0 +1,15 @@
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\bin\Debug\net9.0\CampusLostAndFound.Application.deps.json
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\bin\Debug\net9.0\CampusLostAndFound.Application.dll
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\bin\Debug\net9.0\CampusLostAndFound.Application.pdb
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\bin\Debug\net9.0\CampusLostAndFound.Domain.dll
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\bin\Debug\net9.0\CampusLostAndFound.Domain.pdb
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\obj\Debug\net9.0\CampusLostAndFound.Application.csproj.AssemblyReference.cache
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\obj\Debug\net9.0\CampusLostAndFound.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\obj\Debug\net9.0\CampusLostAndFound.Application.AssemblyInfoInputs.cache
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\obj\Debug\net9.0\CampusLostAndFound.Application.AssemblyInfo.cs
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\obj\Debug\net9.0\CampusLostAndFound.Application.csproj.CoreCompileInputs.cache
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\obj\Debug\net9.0\CampusLo.57DA01EA.Up2Date
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\obj\Debug\net9.0\CampusLostAndFound.Application.dll
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\obj\Debug\net9.0\refint\CampusLostAndFound.Application.dll
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\obj\Debug\net9.0\CampusLostAndFound.Application.pdb
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Application\obj\Debug\net9.0\ref\CampusLostAndFound.Application.dll

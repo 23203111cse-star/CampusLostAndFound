@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "WQkSwvnfiDY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Elite Gadget\\Downloads\\CampusLostAndFound_Updated\\Lost and Found System\\CampusLostAndFound\\CampusLostAndFound.Application\\CampusLostAndFound.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Elite Gadget\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
+    "C:\\Users\\Elite Gadget\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.1.1\\fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
+    "C:\\Users\\Elite Gadget\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.7\\microsoft.extensions.dependencyinjection.abstractions.10.0.7.nupkg.sha512",
+    "C:\\Users\\Elite Gadget\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.23\\microsoft.netcore.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\Elite Gadget\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.23\\microsoft.windowsdesktop.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\Elite Gadget\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.23\\microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512"
+  ],
+  "logs": []
+}

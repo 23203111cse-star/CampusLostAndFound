@@ -1,0 +1,11 @@
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Domain\bin\Debug\net9.0\CampusLostAndFound.Domain.deps.json
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Domain\bin\Debug\net9.0\CampusLostAndFound.Domain.dll
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Domain\bin\Debug\net9.0\CampusLostAndFound.Domain.pdb
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Domain\obj\Debug\net9.0\CampusLostAndFound.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Domain\obj\Debug\net9.0\CampusLostAndFound.Domain.AssemblyInfoInputs.cache
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Domain\obj\Debug\net9.0\CampusLostAndFound.Domain.AssemblyInfo.cs
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Domain\obj\Debug\net9.0\CampusLostAndFound.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Domain\obj\Debug\net9.0\CampusLostAndFound.Domain.dll
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Domain\obj\Debug\net9.0\refint\CampusLostAndFound.Domain.dll
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Domain\obj\Debug\net9.0\CampusLostAndFound.Domain.pdb
+C:\Users\Elite Gadget\Downloads\CampusLostAndFound_Updated\Lost and Found System\CampusLostAndFound\CampusLostAndFound.Domain\obj\Debug\net9.0\ref\CampusLostAndFound.Domain.dll
